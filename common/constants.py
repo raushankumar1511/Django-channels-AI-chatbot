@@ -1,0 +1,5 @@
+TOKEN_INFO_URL = "https://oauth2.googleapis.com/tokeninfo"
+TOKEN_URL = "https://oauth2.googleapis.com/token"
+REVOKE_URL = "https://oauth2.googleapis.com/revoke"
+USERINFO_URL = "https://www.googleapis.com/oauth2/v2/userinfo"
+AUTH_URL = "https://accounts.google.com/o/oauth2/v2/auth"
