@@ -16,3 +16,17 @@ class GenderEnum(BaseEnum):
     MALE = "Male"
     FEMALE = "Female"
     OTHER = "Other"
+
+
+class RoleTypeEnum(BaseEnum):
+    USER = "User"
+    ASSISTANT = "Assistant"
+    SYSTEM = "System"
+
+
+class WebsocketResponseType(BaseEnum):
+    SCHEMA_COMMUNICATION = "SCHEMA_COMMUNICATION"
+    RESPONSE_MESSAGE = "RESPONSE_MESSAGE"
+    ERROR_RESPONSE = "ERROR_RESPONSE"
+    STREAMING_RESPONSE = "STREAMING_RESPONSE"
+    MESSAGE_CREATED_RESPONSE = "MESSAGE_CREATED_RESPONSE"

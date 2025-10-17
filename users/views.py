@@ -126,6 +126,14 @@ class RefreshTokenView(APIView):
 
 
 class ProfieView(APIView):
+    permission_classes = []
+
     def get(self, request):
+        print(request.user)
+        if not request.user:
+            print("not user found")
+        if request.user.is_anonymous:
+            print("user is anonymous")
+        return Response({"hellos": "hey"})
         serializer = UserSerializer(request.user)
         return Response(serializer.data)
