@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16
+    container_name: postgres_chat_container
+    restart: always
+    environment:
+      - .env
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    
+volumes:
+  postgres_data:

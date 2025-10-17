@@ -1,0 +1,32 @@
+Apis needed:
+1. Create thread
+2. get messages in a thread
+3. Delete thread
+4. list all thread
+get all thread
+get messages in a thread
+
+
+#
+client send the request for the websocket connection by passing the token in the query params 
+now i have two options one is i do the authentication via middleware so what if 
+
+
+#
+How can i validate the the connection using the message body?
+define the type of input message 
+suppose we defined two type one is type authentication, and other one is query
+when the type be authentication then check then get the token from the data and 
+validate that if valid then sent the user of the scope to the user obtained from the token
+and set the user as authenticated
+
+if the message type is query then we first check the scope and its user, is it authenticated or 
+not, if not authenticated then return a error response and disconnect the websocket connection, 
+but if everything goes right then take the query and process it and send the response from
+the llm to the client
+
+but there is one issue in this, if the websocket connection is accepted and after that clinet not send
+message to authenticate the current connection in this case it make lead us many opened connection and
+it will bite us by consuming large amount of memory.
+
+connection established -> wait for the first message for only 5 second if not recived then close the connection.
